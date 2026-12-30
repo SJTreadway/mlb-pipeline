@@ -1,6 +1,6 @@
 pybaseball==2.2.7
 pandas==2.1.4
-pyarrow==14.0.1
+pyarrow==26.0.1
 numpy
 snowflake-connector-python[pandas]
 requests
